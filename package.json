@@ -1,0 +1,14 @@
+{
+  "name": "functions",
+  "description": "WebAuthn (biometric) + Firebase Auth backend",
+  "engines": {
+    "node": "20"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.1.0",
+    "firebase-functions": "^5.0.0",
+    "@simplewebauthn/server": "^9.0.3"
+  },
+  "private": true
+}

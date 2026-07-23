@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // All reads/writes to the `users` collection happen through Cloud
+    // Functions (using the Admin SDK, which bypasses these rules).
+    // Clients are never allowed to touch it directly.
+    match /users/{userId} {
+      allow read, write: if false;
+    }
+  }
+}

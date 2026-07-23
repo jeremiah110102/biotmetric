@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-card">
+      <h1>Welcome 👋</h1>
+      <p id="user-email" class="user-email"></p>
+
+      <div id="error-msg" class="error-msg"></div>
+      <div id="info-msg" class="info-msg"></div>
+
+      <button id="enable-biometric-btn" class="biometric-btn">
+        <span class="fingerprint-icon">🫆</span> Enable Face / Touch ID login
+      </button>
+
+      <button id="logout-btn">Log Out</button>
+    </div>
+  </div>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
